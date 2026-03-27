@@ -1,0 +1,2 @@
+python-telegram-bot[job-queue]>=22.5,<23.0
+requests>=2.32,<3.0
